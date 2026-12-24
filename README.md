@@ -1,59 +1,85 @@
-<h2> <img src="https://raw.githubusercontent.com/verma-anushka/verma-anushka/master/gifs/wave.gif" width="30px"> Hey there! I'm Devansh</h2>
+# Devansh Yadav
 
+### Software Developer | Python | SQL | C++ | AI/ML & Data Engineering
 
-### 👨🏻‍💻 &nbsp;About Me
+B.Tech Information Technology graduate interested in building reliable software, intelligent applications, and data-driven solutions. I enjoy solving programming problems and developing practical projects using Python, SQL, and modern AI technologies.
 
-💡 &nbsp;I like to explore new technologies and develop software solutions and quick hacks.\
-🎓 &nbsp;I'm currently pursuing B.Tech (Information Technology) at the Madan Mohan Malviya University of Technology.\
-✍ &nbsp;I am interested in Competitive Programming and Open Source contributions.\
-✉ &nbsp;You can shoot me an email at devanshpratap2302@gmail.com ! I'll try to respond as soon as I can.
+- 💻 Strong foundation in **Python, SQL, C++ and Data Structures & Algorithms**
+- 🤖 Hands-on project experience in **Machine Learning, Generative AI, RAG and Agentic AI**
+- ⚙️ Interested in **Backend Development, Data Engineering and Automation**
+- 🏆 **GATE 2026 (DA) Qualified** — Score: 418
+- 🥇 **University Rank 1** — Smart India Hackathon 2023
+- 🧩 Solved **400+ DSA problems**
+- 🎯 Open to Software Development, Python, Backend and Data/Automation Engineering opportunities.
 
-<img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
+---
 
-### 🛠 &nbsp;Tech Stack
+## Technical Skills
 
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![C](https://img.shields.io/badge/-C-05122A?style=flat&logo=C&logoColor=A8B9CC)&nbsp;
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=C%2B%2B&logoColor=00599C)&nbsp;
+| Category | Technologies |
+|---|---|
+| **Programming** | Python, C++, C, SQL |
+| **Data Science & ML** | Pandas, NumPy, Scikit-learn, PyTorch, TensorFlow, Matplotlib |
+| **Generative AI** | LLMs, RAG, LangChain, LangGraph, FAISS, BM25, RAGAS |
+| **Backend Development** | FastAPI, Streamlit, Redis |
+| **Databases** | PostgreSQL, MySQL |
+| **Tools & Platforms** | Git, GitHub, Docker, Linux, VS Code |
 
+---
 
+## Featured Projects
 
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)
+### 1. AgenticRAG — Multi-Agent Self-Correcting RAG System
 
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
+[GitHub Repository](https://github.com/Devanshyadv/Agentic-RAG)
 
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
+A document-grounded question-answering system designed to improve retrieval relevance and answer reliability through multi-agent workflows.
 
+- Implemented hybrid retrieval using **FAISS (dense search) and BM25 (sparse search)**.
+- Applied **Reciprocal Rank Fusion (RRF)** to combine retrieval results.
+- Developed query analysis, rewriting and relevance-grading workflows using LangGraph.
+- Integrated claim-level verification and answer-quality evaluation with RAGAS.
+- Built an application using **FastAPI, Redis, Streamlit, Ollama and Gemini API**.
 
+**Tech Stack:** Python, LangGraph, LangChain, FAISS, BM25, FastAPI, Redis, Streamlit.
 
-### ⚙ &nbsp;GitHub Analytics
-&nbsp;
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Devanshyadv&theme=blueberry&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
-&nbsp;
+### 2. LendLens — Explainable Credit Risk Analysis
 
-<a href="https://github.com/Devanhyadv">
- <img align="center" src="https://github-readme-stats.vercel.app/api?username=Devanshyadv&show_icons=true&theme=dark&line_height=27" alt="Devansh's github stats"/>&nbsp;
-</a>
-&nbsp;
+An analytical project focused on identifying credit-risk patterns and investigating data quality in applicant-level financial data.
 
+- Performed exploratory data analysis on **300K+ applicant records**.
+- Investigated missing values, outliers and anomalous employment-duration records.
+- Analyzed repayment-difficulty patterns across applicant and loan segments.
+- Explored factors associated with loan repayment difficulties.
 
-## 😂 Here is a random joke that'll make you laugh!
-![Jokes Card](https://readme-jokes.vercel.app/api)
+**Tech Stack:** Python, Pandas, NumPy, Matplotlib, Seaborn, SQL, Machine Learning.
 
-### 🤝🏻 &nbsp;Connect with Me
+---
 
-<p align="center">
+## Achievements & Certifications
 
-<a href="https://www.linkedin.com/in/devansh-yadav-290250280/"><img src="https://img.shields.io/badge/-Devansh%20Yadav-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
+- **GATE 2026:** Qualified in Data Science & Artificial Intelligence (Score: 418).
+- **Smart India Hackathon 2023:** University Rank 1.
+- **NPTEL Computer Vision:** IIT Kharagpur — 77% (Top 5%).
+- **NPTEL Deep Learning:** IIT Ropar.
+- **Data Structures & Algorithms:** 400+ problems solved.
 
+---
 
-</p>
+## Education
 
-<!---
-Devanhyadv/Devanhyadv is a ✨ special ✨ repository because its README.md (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Bachelor of Technology — Information Technology**  
+Madan Mohan Malaviya University of Technology, Gorakhpur  
+Graduated: June 2026
+
+---
+
+## Connect With Me
+
+- **LinkedIn:** [Devansh Yadav](https://www.linkedin.com/in/devansh-yadav-290250280/)
+- **Portfolio:** [devansh-yadav-portfolio.vercel.app](https://devansh-yadav-portfolio.vercel.app)
+- **Email:** [devanshpratap2302@gmail.com](mailto:devanshpratap2302@gmail.com)
+
+---
+
+*Always learning, building, and solving meaningful problems.*
