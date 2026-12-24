@@ -1,85 +1,85 @@
-# Devansh Yadav
+# Hey, I'm Devansh 👋
 
-### Software Developer | Python | SQL | C++ | AI/ML & Data Engineering
+**I build software, explore AI, and turn ideas into working projects.**
 
-B.Tech Information Technology graduate interested in building reliable software, intelligent applications, and data-driven solutions. I enjoy solving programming problems and developing practical projects using Python, SQL, and modern AI technologies.
+I'm a developer interested in Python, backend engineering, data systems, and AI-powered applications. I enjoy experimenting with new technologies, solving problems, and building things that are useful.
 
-- 💻 Strong foundation in **Python, SQL, C++ and Data Structures & Algorithms**
-- 🤖 Hands-on project experience in **Machine Learning, Generative AI, RAG and Agentic AI**
-- ⚙️ Interested in **Backend Development, Data Engineering and Automation**
-- 🏆 **GATE 2026 (DA) Qualified** — Score: 418
-- 🥇 **University Rank 1** — Smart India Hackathon 2023
-- 🧩 Solved **400+ DSA problems**
-- 🎯 Open to Software Development, Python, Backend and Data/Automation Engineering opportunities.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/devansh-yadav-290250280/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:devanshpratap2302@gmail.com)
 
 ---
 
-## Technical Skills
+### 🚀 What I'm Interested In
 
-| Category | Technologies |
-|---|---|
-| **Programming** | Python, C++, C, SQL |
-| **Data Science & ML** | Pandas, NumPy, Scikit-learn, PyTorch, TensorFlow, Matplotlib |
-| **Generative AI** | LLMs, RAG, LangChain, LangGraph, FAISS, BM25, RAGAS |
-| **Backend Development** | FastAPI, Streamlit, Redis |
-| **Databases** | PostgreSQL, MySQL |
-| **Tools & Platforms** | Git, GitHub, Docker, Linux, VS Code |
+- Building backend applications and APIs with Python.
+- Exploring Generative AI, LLMs, RAG and multi-agent systems.
+- Working with data, databases and automation.
+- Writing efficient code and solving algorithmic problems.
+- Learning by building real-world projects.
 
 ---
 
-## Featured Projects
+### 🛠️ A Few Things I've Built
 
-### 1. AgenticRAG — Multi-Agent Self-Correcting RAG System
+**[AgenticRAG](https://github.com/Devanshyadv/Agentic-RAG)**
 
-[GitHub Repository](https://github.com/Devanshyadv/Agentic-RAG)
+*A multi-agent, self-correcting Retrieval-Augmented Generation system.*
 
-A document-grounded question-answering system designed to improve retrieval relevance and answer reliability through multi-agent workflows.
+A document-based question-answering application that combines hybrid search, query refinement, relevance evaluation and answer verification.
 
-- Implemented hybrid retrieval using **FAISS (dense search) and BM25 (sparse search)**.
-- Applied **Reciprocal Rank Fusion (RRF)** to combine retrieval results.
-- Developed query analysis, rewriting and relevance-grading workflows using LangGraph.
-- Integrated claim-level verification and answer-quality evaluation with RAGAS.
-- Built an application using **FastAPI, Redis, Streamlit, Ollama and Gemini API**.
+`Python` `LangGraph` `LangChain` `FAISS` `BM25` `FastAPI` `Redis`
 
-**Tech Stack:** Python, LangGraph, LangChain, FAISS, BM25, FastAPI, Redis, Streamlit.
+**LendLens**
 
-### 2. LendLens — Explainable Credit Risk Analysis
+*An explainable credit-risk analysis project.*
 
-An analytical project focused on identifying credit-risk patterns and investigating data quality in applicant-level financial data.
+An analytical workbench focused on applicant-level financial data, data-quality investigation, credit-risk patterns and repayment-difficulty analysis.
 
-- Performed exploratory data analysis on **300K+ applicant records**.
-- Investigated missing values, outliers and anomalous employment-duration records.
-- Analyzed repayment-difficulty patterns across applicant and loan segments.
-- Explored factors associated with loan repayment difficulties.
-
-**Tech Stack:** Python, Pandas, NumPy, Matplotlib, Seaborn, SQL, Machine Learning.
+`Python` `Pandas` `NumPy` `Data Analysis` `Machine Learning`
 
 ---
 
-## Achievements & Certifications
+### 🧰 My Toolbox
 
-- **GATE 2026:** Qualified in Data Science & Artificial Intelligence (Score: 418).
-- **Smart India Hackathon 2023:** University Rank 1.
-- **NPTEL Computer Vision:** IIT Kharagpur — 77% (Top 5%).
-- **NPTEL Deep Learning:** IIT Ropar.
-- **Data Structures & Algorithms:** 400+ problems solved.
+**Languages**
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
-## Education
+**AI & Data**
 
-**Bachelor of Technology — Information Technology**  
-Madan Mohan Malaviya University of Technology, Gorakhpur  
-Graduated: June 2026
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
----
+**Backend & Tools**
 
-## Connect With Me
-
-- **LinkedIn:** [Devansh Yadav](https://www.linkedin.com/in/devansh-yadav-290250280/)
-- **Portfolio:** [devansh-yadav-portfolio.vercel.app](https://devansh-yadav-portfolio.vercel.app)
-- **Email:** [devanshpratap2302@gmail.com](mailto:devanshpratap2302@gmail.com)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
-*Always learning, building, and solving meaningful problems.*
+### 🌱 Currently Exploring
+
+- Agentic AI and advanced RAG architectures.
+- Backend development and system design.
+- Data engineering workflows.
+- Open-source development.
+
+---
+
+### 🤝 Let's Connect
+
+I'm always interested in discussing software development, AI, interesting projects and open-source ideas.
+
+**LinkedIn:** [Devansh Yadav](https://www.linkedin.com/in/devansh-yadav-290250280/)
+
+**Email:** [devanshpratap2302@gmail.com](mailto:devanshpratap2302@gmail.com)
+
+---
+
+*Build. Break. Learn. Repeat. 🚀*
